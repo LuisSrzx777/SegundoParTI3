@@ -19,15 +19,6 @@ Simular el envío de mensajes usando distintos canales (email, SMS, push).
 Estructura del Proyecto
 notificaciones/
 ├── main.py
-├── usuario.py
-├── observador.py
-├── notificacion.py
-├── notificaciones/
-│   ├── interfaz_notificacion.py
-│   ├── email_notificacion.py
-│   ├── sms_notificacion.py
-│   ├── push_notificacion.py
-│   └── notificacion_factory.py
 └── README.md
 
 Patrones de Diseño Aplicados
