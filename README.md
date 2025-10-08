@@ -18,8 +18,8 @@ Simular el envío de mensajes usando distintos canales (email, SMS, push).
 
 Estructura del Proyecto
 notificaciones/
- Trabajo.py
- README.md
+ trabajo.py
+     README.md
 
 Patrones de Diseño Aplicados
 🧭 Observer
