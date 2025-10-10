@@ -49,11 +49,7 @@ Liskov Substitution	Las subclases de notificación pueden sustituir a la interfa
 Interface Segregation	Se crean interfaces específicas (INotificacion, IObservador)
 Dependency Inversion	El código depende de abstracciones (interfaces) y no de clases concretas
 🚀 Cómo Ejecutar
-1. Clona el repositorio:
-bash
-git clone https://github.com/tuusuario/notificaciones.git
-cd notificaciones
-2. Ejecuta el script principal:
+
 bash
 python main.py
 💻 Ejemplo de Uso
