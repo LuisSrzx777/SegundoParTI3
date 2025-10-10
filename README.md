@@ -70,7 +70,9 @@ sistema.suscribir(usuario2)
 
 # Enviar notificaciones
 sistema.enviar_notificacion("¡Nueva actualización disponible!", "email")
+
 📈 Características
+
 ✅ Extensible: Fácil agregar nuevos tipos de notificación
 
 ✅ Desacoplado: Bajo acoplamiento entre componentes
