@@ -52,6 +52,7 @@ Dependency Inversion	El código depende de abstracciones (interfaces) y no de cl
 
 bash
 python main.py
+
 💻 Ejemplo de Uso
 python
 # Ejemplo de código de uso
