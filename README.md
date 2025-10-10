@@ -23,7 +23,6 @@ notificaciones/
 
 ├── trabajo.py
 
-├── main.py
 
 └── README.md
 
