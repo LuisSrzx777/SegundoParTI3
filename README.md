@@ -1,4 +1,5 @@
 🔔 Sistema de Notificaciones con Patrones de Diseño
+
 📋 Descripción del Proyecto
 Este proyecto implementa un Sistema de Notificaciones que permite enviar mensajes a los usuarios a través de diferentes canales: correo electrónico, SMS y notificaciones push.
 
