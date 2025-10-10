@@ -5,6 +5,7 @@ Este proyecto implementa un Sistema de Notificaciones que permite enviar mensaje
 El objetivo principal es aplicar los patrones de diseño Observer y Factory Method, junto con los principios SOLID, para construir un sistema extensible, mantenible y orientado a objetos.
 
 🎯 Objetivos
+
 ✅ Aplicar diseño orientado a objetos y patrones de diseño comunes
 
 ✅ Implementar una arquitectura desacoplada mediante interfaces y clases específicas
@@ -16,9 +17,13 @@ El objetivo principal es aplicar los patrones de diseño Observer y Factory Meth
 🏗️ Estructura del Proyecto
 text
 notificaciones/
+
 │
+
 ├── trabajo.py
+
 ├── main.py
+
 └── README.md
 🎨 Patrones de Diseño Aplicados
 👁️ Observer Pattern
