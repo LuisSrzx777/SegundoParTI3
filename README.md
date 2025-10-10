@@ -26,11 +26,14 @@ notificaciones/
 ├── main.py
 
 └── README.md
+
 🎨 Patrones de Diseño Aplicados
+
 👁️ Observer Pattern
 Usuario implementa la interfaz IObservador, permitiendo que reciba actualizaciones
 
 Notificacion actúa como el Sujeto, manteniendo una lista de observadores (usuarios) y notificándolos cuando hay un mensaje nuevo
+
 
 🏭 Factory Method Pattern
 Se define la interfaz INotificacion con el método enviar(mensaje: str)
